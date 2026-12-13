@@ -395,17 +395,6 @@ tshark -r part3-retransmissions-sanitized.pcap -Y tcp.analysis.retransmission | 
 
 ---
 
-## Publishing checklist
-
-- [x] Removed secrets and identifying details (real IP → `10.0.0.10`, MACs randomized, IPv6 kept out, Wi-Fi and host names excluded)
-- [x] Verified sanitization with tshark (0 matches for real IP and MACs)
-- [x] Added setup instructions and commands
-- [x] Checked screenshots and logs (sanitized captures only, Wireshark window only)
-- [x] Malicious indicators defanged
-- [x] Clearly labeled as a lab project and a public training PCAP
-
----
-
 ## References
 
 - Exercise: malware-traffic-analysis.net, *2026-11-10 Traffic Analysis Exercise "The Lucky Turkey"*: https://www.malware-traffic-analysis.net/2026/11/10/index.html
